@@ -3,7 +3,13 @@
 **PhaseVocoder** is a real-time, 4-voice polyphonic vocal harmonizer plugin developed in C++ using the JUCE framework as part of a BSc thesis in Sound &amp; Music Computing. 
 Each voice is triggered via incoming MIDI notes, allowing you to play a monophonic vocal track like a polyphonic synthesizer. 
 
----
+## Key features 
+** 4-voice dynamic polyphony: standard polyphonic voice allocation (omni MIDI channel, oldest-note voice stealing). Up to 4 simultaneous MIDI notes can be played at once. 
+**Per-voice controls: indipendent gain, pan, detune and delay for each of the 4 voice slots. 
+**Shared STFT engine: single forward FFT analysis shared across all active voices to optimize CPU usage. 
+**Identity phase-locking: preserve vertical phase coherence around spectral peak to reduce artifacts (phasiness) on sustained notes. 
+**Formant preservation: spectral envelope correction to preserve timbrical quality. 
+**SWIPE inspired pitch tracker: real-time f0 estimation with low-pass pre-filtering and sub-octave validation to prevent octave jumps. 
 
 ## Installation 
 

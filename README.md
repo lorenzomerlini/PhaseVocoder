@@ -1,4 +1,4 @@
-# PhaseVocoder - MIDI-Controlled polyphonic vocal harmonizer (VST3) 
+# PhaseVocoder - MIDI-Controlled polyphonic vocal harmonizer (VST3/AU) 
 
 **PhaseVocoder** is a real-time, 4-voice polyphonic vocal harmonizer plugin developed in C++ using the JUCE framework as part of a BSc thesis in Sound &amp; Music Computing. 
 Each voice is triggered via incoming MIDI notes, allowing you to play a monophonic vocal track like a polyphonic synthesizer. 
@@ -13,7 +13,7 @@ Each voice is triggered via incoming MIDI notes, allowing you to play a monophon
 
 ## Installation 
 
-Download the '.zip' archive for your OS from the [Releases] page and copy the plugin files to your system folders: 
+Download the '.zip' archive for your OS from the [Releases](https://github.com/lorenzomerlini/PhaseVocoder/releases/tag/PhaseVocoder) page and copy the plugin files to your system folders: 
 
 * **Windows(x64):** Copy 'PhaseVocoder.vst3' to: 'C:\Program Files\Common Files\VST3\'
 * **macOS (VST3 & AU):**

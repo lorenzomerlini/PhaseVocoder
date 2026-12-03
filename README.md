@@ -13,13 +13,18 @@ Each voice is triggered via incoming MIDI notes, allowing you to play a monophon
 
 ## Installation 
 
-Download the .zip file from the [Releases] page and copy 'PhaseVocoder.vst3' to the system VST3 directory: 
-Windows: C:\Program Files\Common Files\VST3\ 
-macOS: /Library/Audio/Plug-Ins/VST3/
+Download the '.zip' archive for your OS from the [Releases] page and copy the plugin files to your system folders: 
 
-(if macOS blocks the unsigned library on first scan, run "xattr -cr /Library/Audio/Plug-Ins/VST3/PhaseVocoder.vst3" in Terminal). 
+* **Windows(x64):** Copy 'PhaseVocoder.vst3' to: 'C:\Program Files\Common Files\VST3\'
+* **macOS (VST3 & AU):**
+  * Copy `PhaseVocoder.vst3` to: `/Library/Audio/Plug-Ins/VST3/`
+  * Copy `PhaseVocoder.component` to: `/Library/Audio/Plug-Ins/Components/`
+ 
+*(If macOS blocks the unsigned binaries on first scan, run these commands in Terminal:*
+  `xattr -cr /Library/Audio/Plug-Ins/VST3/PhaseVocoder.vst3`
+  `xattr -cr /Library/Audio/Plug-Ins/Components/PhaseVocoder.component`*)*
 
-Rescan plugins in your DAW (compatible with any VST3). 
+Rescan plugins in your DAW (compatible with any VST3 host or Logic Pro via AU).
 
 ## DAW Routing 
 
